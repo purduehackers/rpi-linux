@@ -70,4 +70,11 @@ config LOGO_SUPERH_CLUT224
 	depends on SUPERH
 	default y
 
+config LOGO_PHACK
+	bool "Purdue Hackers logo"
+	default y
+	help
+	  Display the Purdue Hackers glider as the boot logo.
+	  Includes monochrome, 16-color, and 224-color variants.
+
 endif # LOGO

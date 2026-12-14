@@ -101,6 +101,14 @@ const struct linux_logo * __ref fb_find_logo(int depth)
 		logo = &logo_superh_clut224;
 #endif
 	}
+#ifdef CONFIG_LOGO_PHACK
+	if (depth >= 1)
+		logo = &logo_phack_mono;
+	if (depth >= 4)
+		logo = &logo_phack_vga16;
+	if (depth >= 8)
+		logo = &logo_phack_clut224;
+#endif
 	return logo;
 }
 EXPORT_SYMBOL_GPL(fb_find_logo);
